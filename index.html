@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StyleCart – Smart Fashion E-Commerce & Customer Analytics Platform</title>
+  <meta name="description" content="Discover fashion you'll love, at prices you'll love. Shop trending men's and women's clothing, denim, hoodies, and sneakers." />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="top-bar">
+    <span>✨ Special Offer: <strong>Free Delivery</strong> on all orders | Use Code: <strong>STYLE20</strong> for 20% OFF</span>
+  </div>
+
+  <!-- Main Sticky Navbar -->
+  <header class="header">
+    <div class="container">
+      <nav class="navbar">
+        <!-- Logo -->
+        <a href="index.html" class="logo">
+          <span class="logo-symbol">S</span>
+          <span>Style<span class="logo-highlight">Cart</span></span>
+        </a>
+
+        <!-- Desktop Navigation Menu -->
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="products.html?gender=Men" class="nav-link">Men</a></li>
+          <li><a href="products.html?gender=Women" class="nav-link">Women</a></li>
+          <li><a href="products.html?new=true" class="nav-link">New Arrivals</a></li>
+          <li><a href="products.html?sale=true" class="nav-link sale-link">Sale</a></li>
+        </ul>
+
+        <!-- Right Side Nav Actions -->
+        <div class="nav-actions">
+          <!-- Search Icon -->
+          <button class="nav-action-btn search-toggle-btn" title="Search products" aria-label="Search">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </button>
+
+          <!-- Wishlist Icon with Count -->
+          <a href="wishlist.html" class="nav-action-btn" title="My Wishlist" aria-label="Wishlist">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+            </svg>
+            <span class="badge-count wishlist-count-badge">0</span>
+          </a>
+
+          <!-- Orders / Track Icon -->
+          <a href="orders.html" class="nav-action-btn" title="My Orders & Tracking" aria-label="My Orders">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="1" y="3" width="15" height="13"></rect>
+              <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+              <circle cx="5.5" cy="18.5" r="2.5"></circle>
+              <circle cx="18.5" cy="18.5" r="2.5"></circle>
+            </svg>
+          </a>
+
+          <!-- Shopping Bag with Count -->
+          <a href="cart.html" class="nav-action-btn" title="Shopping Bag" aria-label="Cart">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <path d="M16 10a4 4 0 0 1-8 0"></path>
+            </svg>
+            <span class="badge-count cart-count-badge">0</span>
+          </a>
+
+          <!-- Mobile Hamburger Toggle -->
+          <button class="mobile-menu-toggle" aria-label="Toggle navigation menu">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer">
+    <div class="mobile-drawer-header">
+      <div class="logo">
+        <span class="logo-symbol">S</span>
+        <span>Style<span class="logo-highlight">Cart</span></span>
+      </div>
+      <button class="modal-close-btn mobile-menu-close">&times;</button>
+    </div>
+    <div class="mobile-nav-links">
+      <a href="index.html" class="mobile-nav-link active">Home</a>
+      <a href="products.html" class="mobile-nav-link">All Products</a>
+      <a href="products.html?gender=Men" class="mobile-nav-link">Men's Fashion</a>
+      <a href="products.html?gender=Women" class="mobile-nav-link">Women's Fashion</a>
+      <a href="products.html?new=true" class="mobile-nav-link">New Arrivals</a>
+      <a href="products.html?sale=true" class="mobile-nav-link" style="color: var(--color-accent);">Sale</a>
+      <a href="wishlist.html" class="mobile-nav-link">My Wishlist</a>
+      <a href="orders.html" class="mobile-nav-link">My Orders & Tracking</a>
+      <a href="cart.html" class="mobile-nav-link">Shopping Bag</a>
+      <a href="admin.html" class="mobile-nav-link" style="color: var(--color-text-light); font-size: 0.875rem; margin-top: 1rem;">Admin & DS Analytics</a>
+    </div>
+  </div>
+  <div class="mobile-overlay"></div>
+
+  <!-- Main Content -->
+  <main class="main-content">
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="hero-background-art"></div>
+      <div class="container">
+        <div class="hero-content">
+          <h1 class="hero-title">Style That Speaks For You</h1>
+          <p class="hero-subtitle">Discover fashion you'll love, at prices you'll love.</p>
+          <div class="hero-buttons">
+            <a href="products.html?gender=Men" class="btn btn-primary btn-lg">Shop Men</a>
+            <a href="products.html?gender=Women" class="btn btn-outline btn-lg" style="color:#ffffff; border-color:rgba(255,255,255,0.4);">Shop Women</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Small Customer Trust Strip -->
+    <div class="trust-strip">
+      <div class="container">
+        <div class="trust-grid">
+          <div class="trust-item"><span class="trust-check">✓</span> Easy Returns</div>
+          <div class="trust-item"><span class="trust-check">✓</span> Secure Checkout</div>
+          <div class="trust-item"><span class="trust-check">✓</span> Fast Delivery</div>
+          <div class="trust-item"><span class="trust-check">✓</span> Quality Products</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Shop By Category -->
+    <section class="section" style="padding-bottom: 2rem;">
+      <div class="container">
+        <div class="section-header" style="margin-bottom: 2rem;">
+          <h2 class="section-title">Shop By Category</h2>
+          <p class="section-subtitle">Find your daily essentials across curated wardrobe staples.</p>
+        </div>
+
+        <div id="shopByCategoryGrid" class="category-grid">
+          <!-- Populated by home.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Trending Now (8 products) -->
+    <section class="section section-subtle">
+      <div class="container">
+        <div class="section-header" style="margin-bottom: 2rem;">
+          <h2 class="section-title">Trending Now</h2>
+          <p class="section-subtitle">Our shoppers' most popular choices this week.</p>
+        </div>
+
+        <div id="trendingProductsGrid" class="product-grid">
+          <!-- Populated by home.js -->
+        </div>
+
+        <div style="text-align: center; margin-top: 2.5rem;">
+          <a href="products.html" class="btn btn-outline">Explore All Products</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Clean Promotional Strip (No loud cartoon banners) -->
+    <div class="container">
+      <div class="clean-promo-strip">
+        <div>
+          <div class="promo-tag">LIMITED TIME OFFER</div>
+          <h3 class="promo-title">20% Off Your Entire Order</h3>
+          <p class="promo-sub">Use coupon code <strong>STYLE20</strong> at checkout to unlock savings on all apparel.</p>
+        </div>
+        <div>
+          <a href="products.html?sale=true" class="btn btn-accent btn-lg">Shop Sale</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Recommended For You (Personalized / Similar) -->
+    <section class="section" style="padding-top: 1rem;">
+      <div class="container">
+        <div class="section-header" style="margin-bottom: 2rem;">
+          <h2 class="section-title">Recommended For You</h2>
+          <p class="section-subtitle">Selected styles matching your wardrobe preferences.</p>
+        </div>
+
+        <div id="recommendationsGrid" class="product-grid">
+          <!-- Populated by home.js via RecommendationEngine -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Recently Viewed Section (Hidden if empty) -->
+    <section class="section section-subtle recently-viewed-section" style="display: none; padding-top: 3rem;">
+      <div class="container">
+        <div class="section-header" style="margin-bottom: 2rem;">
+          <h2 class="section-title">Recently Viewed</h2>
+          <p class="section-subtitle">Pick up right where you left off.</p>
+        </div>
+
+        <div id="recentlyViewedHomeGrid" class="product-grid">
+          <!-- Populated by main.js renderRecentlyViewed -->
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Global Search Modal -->
+  <div id="searchModal" class="modal-overlay">
+    <div class="modal-dialog search-modal-dialog">
+      <button class="modal-close-btn search-modal-close" aria-label="Close search">&times;</button>
+      
+      <div class="search-bar-input-wrap">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <input type="text" id="globalSearchInput" class="search-input-field" placeholder="Search by product, category, color, or brand..." autocomplete="off" />
+      </div>
+
+      <div id="searchResultsList" class="search-results-list"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <span class="logo-symbol">S</span>
+            <span>Style<span class="logo-highlight">Cart</span></span>
+          </a>
+          <p class="footer-tagline">"Fashion made simple."<br/>Modern clothing shopping made clear, reliable, and effortless.</p>
+        </div>
+
+        <div class="footer-column">
+          <h4>Customer Service</h4>
+          <div class="footer-links">
+            <a href="orders.html">Track Order</a>
+            <a href="javascript:void(0)" onclick="StyleCart.showToast('Free delivery on all orders.', 'info')">Shipping & Delivery</a>
+            <a href="javascript:void(0)" onclick="StyleCart.showToast('Easy 7-day doorstep returns.', 'info')">Returns & Refunds</a>
+            <a href="javascript:void(0)" onclick="StyleCart.showToast('Support: care@stylecart.in', 'info')">Contact Us</a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="products.html?gender=Men">Men's Collection</a>
+            <a href="products.html?gender=Women">Women's Collection</a>
+            <a href="wishlist.html">Saved Wishlist</a>
+            <a href="admin.html">Admin & Analytics (DS Portfolio)</a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>About StyleCart</h4>
+          <p style="font-size: 0.8125rem; color: #94a3b8; line-height: 1.5;">
+            Built as a Smart Fashion E-Commerce & Customer Analytics Platform. Focuses on intuitive shopping, transparent pricing, and smart product discovery.
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 StyleCart. All rights reserved.</div>
+        <div>Smart Fashion E-Commerce & Customer Analytics Platform</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/products-data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/recommendation.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Orders &amp; Order Tracking - StyleCart</title>
+  <meta name="description" content="Track your orders with real-time simulated delivery milestone progression on StyleCart." />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <span>✨ Free Delivery on all orders | Need assistance? Email care@stylecart.in</span>
+  </div>
+
+  <!-- Navbar -->
+  <header class="header">
+    <div class="container">
+      <nav class="navbar">
+        <a href="index.html" class="logo">
+          <span class="logo-symbol">S</span>
+          <span>Style<span class="logo-highlight">Cart</span></span>
+        </a>
+
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="products.html?gender=Men" class="nav-link">Men</a></li>
+          <li><a href="products.html?gender=Women" class="nav-link">Women</a></li>
+          <li><a href="products.html?new=true" class="nav-link">New Arrivals</a></li>
+          <li><a href="products.html?sale=true" class="nav-link sale-link">Sale</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="nav-action-btn search-toggle-btn" title="Search" aria-label="Search">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          </button>
+          <a href="wishlist.html" class="nav-action-btn" title="Wishlist" aria-label="Wishlist">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            <span class="badge-count wishlist-count-badge">0</span>
+          </a>
+          <a href="orders.html" class="nav-action-btn" title="My Orders & Tracking" aria-label="Orders">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+          </a>
+          <a href="cart.html" class="nav-action-btn" title="Cart" aria-label="Cart">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+            <span class="badge-count cart-count-badge">0</span>
+          </a>
+          <button class="mobile-menu-toggle" aria-label="Toggle navigation menu">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer">
+    <div class="mobile-drawer-header">
+      <div class="logo">
+        <span class="logo-symbol">S</span>
+        <span>Style<span class="logo-highlight">Cart</span></span>
+      </div>
+      <button class="modal-close-btn mobile-menu-close">&times;</button>
+    </div>
+    <div class="mobile-nav-links">
+      <a href="index.html" class="mobile-nav-link">Home</a>
+      <a href="products.html" class="mobile-nav-link">All Products</a>
+      <a href="products.html?gender=Men" class="mobile-nav-link">Men's Fashion</a>
+      <a href="products.html?gender=Women" class="mobile-nav-link">Women's Fashion</a>
+      <a href="products.html?new=true" class="mobile-nav-link">New Arrivals</a>
+      <a href="products.html?sale=true" class="mobile-nav-link" style="color: var(--color-accent);">Sale</a>
+      <a href="wishlist.html" class="mobile-nav-link">My Wishlist</a>
+      <a href="orders.html" class="mobile-nav-link active">My Orders & Tracking</a>
+      <a href="cart.html" class="mobile-nav-link">Shopping Bag</a>
+      <a href="admin.html" class="mobile-nav-link" style="color: var(--color-text-light); font-size: 0.875rem; margin-top: 1rem;">Admin & DS Analytics</a>
+    </div>
+  </div>
+  <div class="mobile-overlay"></div>
+
+  <!-- Breadcrumb Bar -->
+  <div class="breadcrumb-bar">
+    <div class="container">
+      <div class="breadcrumb-list">
+        <a href="index.html">Home</a>
+        <span class="breadcrumb-separator">/</span>
+        <span class="breadcrumb-current">My Orders & Tracking</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main class="main-content section" style="padding-top: 1.5rem;">
+    <div class="container" style="max-width: 820px;">
+      
+      <div style="margin-bottom: 2rem;">
+        <h1 style="font-size: 1.75rem; font-weight: 800; margin-bottom: 0.25rem;">My Orders &amp; Tracking</h1>
+        <p style="color: var(--color-text-muted); font-size: 0.875rem;">
+          View previous order history and track package milestones in real-time.
+        </p>
+      </div>
+
+      <!-- Orders List -->
+      <div id="ordersListContainer" class="orders-list-container">
+        <!-- Populated by orders-page.js -->
+      </div>
+
+      <!-- Empty State -->
+      <div id="emptyOrdersState" class="catalog-empty-state" style="display:none; padding: 4rem 1rem;">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+        <h2 style="font-size: 1.25rem; font-weight: 700; margin-top: 1rem;">No orders placed yet</h2>
+        <p style="font-size: 0.875rem; color: var(--color-text-muted); margin-top: 0.25rem;">When you complete a purchase, your tracked order milestones will appear here.</p>
+        <a href="products.html" class="btn btn-primary" style="margin-top: 1.5rem;">Start Shopping</a>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Global Search Modal -->
+  <div id="searchModal" class="modal-overlay">
+    <div class="modal-dialog search-modal-dialog">
+      <button class="modal-close-btn search-modal-close" aria-label="Close search">&times;</button>
+      <div class="search-bar-input-wrap">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <input type="text" id="globalSearchInput" class="search-input-field" placeholder="Search by name, category, or color..." autocomplete="off" />
+      </div>
+      <div id="searchResultsList" class="search-results-list"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <span class="logo-symbol">S</span>
+            <span>Style<span class="logo-highlight">Cart</span></span>
+          </a>
+          <p class="footer-tagline">"Fashion made simple."<br/>Simulated package tracking for portfolio demonstration.</p>
+        </div>
+        <div class="footer-column">
+          <h4>Customer Support</h4>
+          <div class="footer-links">
+            <a href="orders.html">Track Order</a>
+            <a href="javascript:void(0)" onclick="StyleCart.showToast('Support email: care@stylecart.in', 'info')">care@stylecart.in</a>
+          </div>
+        </div>
+        <div class="footer-column">
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="products.html?gender=Men">Men's Collection</a>
+            <a href="products.html?gender=Women">Women's Collection</a>
+            <a href="admin.html">Admin & Analytics</a>
+          </div>
+        </div>
+        <div class="footer-column">
+          <h4>About</h4>
+          <p style="font-size: 0.8125rem; color: #94a3b8; line-height: 1.5;">
+            Order tracking timeline showing order progress from confirmation to doorstep delivery.
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>© 2026 StyleCart. All rights reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/products-data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/recommendation.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/orders-page.js"></script>
+</body>
+</html>

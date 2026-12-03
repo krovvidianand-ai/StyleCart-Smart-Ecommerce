@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All Products - StyleCart Fashion Store</title>
+  <meta name="description" content="Explore our complete collection of men's and women's clothing, denim, hoodies, jackets, and sneakers with multi-attribute filtering." />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <span>✨ Special Offer: <strong>Free Delivery</strong> on all orders | Code: <strong>STYLE20</strong></span>
+  </div>
+
+  <!-- Navbar -->
+  <header class="header">
+    <div class="container">
+      <nav class="navbar">
+        <a href="index.html" class="logo">
+          <span class="logo-symbol">S</span>
+          <span>Style<span class="logo-highlight">Cart</span></span>
+        </a>
+
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="products.html?gender=Men" class="nav-link">Men</a></li>
+          <li><a href="products.html?gender=Women" class="nav-link">Women</a></li>
+          <li><a href="products.html?new=true" class="nav-link">New Arrivals</a></li>
+          <li><a href="products.html?sale=true" class="nav-link sale-link">Sale</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="nav-action-btn search-toggle-btn" title="Search" aria-label="Search">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          </button>
+          <a href="wishlist.html" class="nav-action-btn" title="Wishlist" aria-label="Wishlist">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            <span class="badge-count wishlist-count-badge">0</span>
+          </a>
+          <a href="orders.html" class="nav-action-btn" title="My Orders & Tracking" aria-label="Orders">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+          </a>
+          <a href="cart.html" class="nav-action-btn" title="Cart" aria-label="Cart">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+            <span class="badge-count cart-count-badge">0</span>
+          </a>
+          <button class="mobile-menu-toggle" aria-label="Toggle navigation menu">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer">
+    <div class="mobile-drawer-header">
+      <div class="logo">
+        <span class="logo-symbol">S</span>
+        <span>Style<span class="logo-highlight">Cart</span></span>
+      </div>
+      <button class="modal-close-btn mobile-menu-close">&times;</button>
+    </div>
+    <div class="mobile-nav-links">
+      <a href="index.html" class="mobile-nav-link">Home</a>
+      <a href="products.html" class="mobile-nav-link active">All Products</a>
+      <a href="products.html?gender=Men" class="mobile-nav-link">Men's Fashion</a>
+      <a href="products.html?gender=Women" class="mobile-nav-link">Women's Fashion</a>
+      <a href="products.html?new=true" class="mobile-nav-link">New Arrivals</a>
+      <a href="products.html?sale=true" class="mobile-nav-link" style="color: var(--color-accent);">Sale</a>
+      <a href="wishlist.html" class="mobile-nav-link">My Wishlist</a>
+      <a href="orders.html" class="mobile-nav-link">My Orders & Tracking</a>
+      <a href="cart.html" class="mobile-nav-link">Shopping Bag</a>
+      <a href="admin.html" class="mobile-nav-link" style="color: var(--color-text-light); font-size: 0.875rem; margin-top: 1rem;">Admin & DS Analytics</a>
+    </div>
+  </div>
+  <div class="mobile-overlay"></div>
+
+  <!-- Breadcrumbs -->
+  <div class="breadcrumb-bar">
+    <div class="container">
+      <div class="breadcrumb-list">
+        <a href="index.html">Home</a>
+        <span class="breadcrumb-separator">/</span>
+        <span id="catalogBreadcrumbCurrent" class="breadcrumb-current">All Products</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Catalog Content -->
+  <main class="main-content section" style="padding-top: 1rem;">
+    <div class="container">
+      <div class="catalog-layout">
+        
+        <!-- Left Sidebar Filters -->
+        <aside class="catalog-sidebar">
+          <div class="sidebar-header">
+            <h3 class="sidebar-title">Filters</h3>
+            <button class="btn-clear-filters">Clear All</button>
+            <button class="sidebar-mobile-close-btn modal-close-btn" style="display:none;">&times;</button>
+          </div>
+
+          <!-- Filter: Gender -->
+          <div class="filter-group">
+            <h4 class="filter-group-title">Gender</h4>
+            <div class="gender-pills-row">
+              <button class="gender-pill-btn active" data-gender="all">All</button>
+              <button class="gender-pill-btn" data-gender="Men">Men</button>
+              <button class="gender-pill-btn" data-gender="Women">Women</button>
+            </div>
+          </div>
+
+          <!-- Filter: Categories -->
+          <div class="filter-group">
+            <h4 class="filter-group-title">Category</h4>
+            <div id="categoryFilterList" class="filter-options">
+              <!-- Populated by catalog.js -->
+            </div>
+          </div>
+
+          <!-- Filter: Brand -->
+          <div class="filter-group">
+            <h4 class="filter-group-title">Brand</h4>
+            <div id="brandFilterList" class="filter-options">
+              <!-- Populated by catalog.js -->
+            </div>
+          </div>
+
+          <!-- Filter: Price Range (Under ₹500, ₹500–₹1000, ₹1000–₹2000, ₹2000+) -->
+          <div class="filter-group">
+            <h4 class="filter-group-title">Price Range</h4>
+            <div class="filter-options">
+              <label class="filter-checkbox-label">
+                <span class="filter-item-name">
+                  <input type="radio" name="priceRange" value="all" checked />
+                  All Prices
+                </span>
+              </label>
+              <label class="filter-checkbox-label">
+                <span class="filter-item-name">
+                  <input type="radio" name="priceRange" value="under-500" />
+                  Under ₹500
+                </span>
+              </label>
+              <label class="filter-checkbox-label">
+                <span class="filter-item-name">
+                  <input type="radio" name="priceRange" value="500-1000" />
+                  ₹500 – ₹1,000
+                </span>
+              </label>
+              <label class="filter-checkbox-label">
+                <span class="filter-item-name">
+                  <input type="radio" name="priceRange" value="1000-2000" />
+                  ₹1,000 – ₹2,000
+                </span>
+              </label>
+              <label class="filter-checkbox-label">
+                <span class="filter-item-name">
+                  <input type="radio" name="priceRange" value="2000-plus" />
+                  ₹2,000+
+                </span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Filter: Size -->
+          <div class="filter-group">
+            <h4 class="filter-group-title">Size</h4>
+            <div class="size-pills-grid">
+              <button class="size-pill-item" data-size="XS">XS</button>
+              <button class="size-pill-item" data-size="S">S</button>
+              <button class="size-pill-item" data-size="M">M</button>
+              <button class="size-pill-item" data-size="L">L</button>
+              <button class="size-pill-item" data-size="XL">XL</button>
+              <button class="size-pill-item" data-size="XXL">XXL</button>
+            </div>
+          </div>
+
+          <!-- Filter: Color -->
+          <div class="filter-group">
+            <h4 class="filter-group-title">Color</h4>
+            <div class="color-swatches-grid">
+              <div class="color-swatch-item" style="background-color: #000000;" data-color="Black" title="Black"></div>
+              <div class="color-swatch-item" style="background-color: #ffffff; border: 1px solid #ccc;" data-color="White" title="White"></div>
+              <div class="color-swatch-item" style="background-color: #1e3a8a;" data-color="Blue" title="Blue"></div>
+              <div class="color-swatch-item" style="background-color: #d7c4b7;" data-color="Beige" title="Beige"></div>
+              <div class="color-swatch-item" style="background-color: #4b5563;" data-color="Grey" title="Grey"></div>
+              <div class="color-swatch-item" style="background-color: #065f46;" data-color="Green" title="Green"></div>
+              <div class="color-swatch-item" style="background-color: #f43f5e;" data-color="Pink" title="Pink / Red"></div>
+            </div>
+          </div>
+
+          <!-- Filter: Rating -->
+          <div class="filter-group">
+            <h4 class="filter-group-title">Customer Rating</h4>
+            <div class="filter-options">
+              <label class="filter-checkbox-label">
+                <span class="filter-item-name">
+                  <input type="radio" name="ratingFilter" value="0" checked />
+                  All Ratings
+                </span>
+              </label>
+              <label class="filter-checkbox-label">
+                <span class="filter-item-name">
+                  <input type="radio" name="ratingFilter" value="4.5" />
+                  4.5★ & Above
+                </span>
+              </label>
+              <label class="filter-checkbox-label">
+                <span class="filter-item-name">
+                  <input type="radio" name="ratingFilter" value="4.0" />
+                  4.0★ & Above
+                </span>
+              </label>
+            </div>
+          </div>
+
+        </aside>
+
+        <!-- Right Products Section -->
+        <section class="catalog-main">
+          
+          <div class="catalog-top-bar">
+            <div>
+              <h1 id="catalogPageTitle" style="font-size: 1.5rem; margin-bottom: 0.2rem;">All Products</h1>
+              <span id="catalogResultsCount" class="catalog-results-count">Showing <strong>24</strong> products</span>
+            </div>
+
+            <div class="flex items-center gap-3">
+              <button class="mobile-filter-trigger-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="21" x2="4" y2="14"></line><line x1="4" y1="10" x2="4" y2="3"></line><line x1="12" y1="21" x2="12" y2="12"></line><line x1="12" y1="8" x2="12" y2="3"></line><line x1="20" y1="21" x2="20" y2="16"></line><line x1="20" y1="12" x2="20" y2="3"></line><line x1="1" y1="14" x2="7" y2="14"></line><line x1="9" y1="8" x2="15" y2="8"></line><line x1="17" y1="16" x2="23" y2="16"></line></svg>
+                Filters
+              </button>
+
+              <div class="catalog-sort-wrap">
+                <label for="catalogSortSelect" class="catalog-sort-label">Sort:</label>
+                <select id="catalogSortSelect" class="catalog-sort-select">
+                  <option value="recommended">Recommended</option>
+                  <option value="newest">Newest</option>
+                  <option value="price-asc">Price: Low to High</option>
+                  <option value="price-desc">Price: High to Low</option>
+                  <option value="rating-desc">Top Rated</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- Active Filter Chips -->
+          <div id="activeFilterChips" class="active-filters-row"></div>
+
+          <!-- Products Grid -->
+          <div id="catalogProductsGrid" class="product-grid"></div>
+
+          <!-- Empty State -->
+          <div id="catalogEmptyState" class="catalog-empty-state" style="display:none;">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <h3 style="margin-top: 0.5rem;">No products found</h3>
+            <p style="font-size: 0.875rem; color: var(--color-text-muted); margin-top: 0.25rem;">Try another search or browse our categories.</p>
+            <button class="btn btn-primary btn-sm" onclick="CatalogController.resetFilters()" style="margin-top: 1rem;">Reset All Filters</button>
+          </div>
+
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Global Search Modal -->
+  <div id="searchModal" class="modal-overlay">
+    <div class="modal-dialog search-modal-dialog">
+      <button class="modal-close-btn search-modal-close" aria-label="Close search">&times;</button>
+      <div class="search-bar-input-wrap">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <input type="text" id="globalSearchInput" class="search-input-field" placeholder="Search by name, category, or color..." autocomplete="off" />
+      </div>
+      <div id="searchResultsList" class="search-results-list"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <span class="logo-symbol">S</span>
+            <span>Style<span class="logo-highlight">Cart</span></span>
+          </a>
+          <p class="footer-tagline">"Fashion made simple."<br/>Clean product browsing with multi-attribute filtering.</p>
+        </div>
+        <div class="footer-column">
+          <h4>Customer Service</h4>
+          <div class="footer-links">
+            <a href="orders.html">Track Order</a>
+            <a href="javascript:void(0)" onclick="StyleCart.showToast('Free delivery on all orders.', 'info')">Shipping & Delivery</a>
+            <a href="javascript:void(0)" onclick="StyleCart.showToast('Easy 7-day doorstep returns.', 'info')">Returns & Refunds</a>
+          </div>
+        </div>
+        <div class="footer-column">
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="products.html?gender=Men">Men's Collection</a>
+            <a href="products.html?gender=Women">Women's Collection</a>
+            <a href="wishlist.html">Saved Wishlist</a>
+            <a href="admin.html">Admin & Analytics</a>
+          </div>
+        </div>
+        <div class="footer-column">
+          <h4>Help & Support</h4>
+          <div class="footer-links">
+            <a href="javascript:void(0)" onclick="StyleCart.showToast('Support email: care@stylecart.in', 'info')">care@stylecart.in</a>
+            <a href="javascript:void(0)" onclick="StyleCart.showToast('Mon-Sat, 9AM-7PM', 'info')">Support Hours</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>© 2026 StyleCart. All rights reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/products-data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/recommendation.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/catalog.js"></script>
+</body>
+</html>

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout - StyleCart</title>
+  <meta name="description" content="Complete your purchase with simple contact info, shipping address, and simulated payment methods." />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <span>✨ Secure Checkout | Free Delivery Enabled</span>
+  </div>
+
+  <!-- Minimal Header for Checkout -->
+  <header class="header">
+    <div class="container">
+      <nav class="navbar" style="justify-content: center;">
+        <a href="index.html" class="logo">
+          <span class="logo-symbol">S</span>
+          <span>Style<span class="logo-highlight">Cart</span></span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Checkout Section -->
+  <main class="main-content section" style="padding-top: 2rem;">
+    <div class="container">
+      
+      <!-- Checkout Active Form Layout -->
+      <div id="checkoutFormLayout" class="checkout-layout">
+        
+        <!-- Left: 4 Section Inputs -->
+        <div class="checkout-main-form">
+          
+          <!-- 1. Contact Information -->
+          <div class="checkout-section-box">
+            <h2 class="checkout-sec-title">1. Contact Information</h2>
+            <div class="form-grid">
+              <div class="form-group">
+                <label class="form-label">First Name *</label>
+                <input type="text" id="inputFirstName" class="form-input" value="Alex" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Last Name *</label>
+                <input type="text" id="inputLastName" class="form-input" value="Morgan" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Email Address *</label>
+                <input type="email" id="inputEmail" class="form-input" value="alex.morgan@example.com" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Phone Number *</label>
+                <input type="tel" id="inputPhone" class="form-input" value="+91 98765 43210" required />
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. Delivery Address -->
+          <div class="checkout-section-box">
+            <h2 class="checkout-sec-title">2. Delivery Address</h2>
+            <div class="form-grid">
+              <div class="form-group col-span-2">
+                <label class="form-label">Street Address / Flat No. *</label>
+                <input type="text" id="inputAddress" class="form-input" value="Flat 402, Skyline Residency, 12th Main Road" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label">City *</label>
+                <input type="text" id="inputCity" class="form-input" value="Bengaluru" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label">State *</label>
+                <input type="text" id="inputState" class="form-input" value="Karnataka" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Pincode *</label>
+                <input type="text" id="inputPincode" class="form-input" value="560038" maxlength="6" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Country</label>
+                <input type="text" class="form-input" value="India" readonly style="background: var(--color-bg-subtle);" />
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. Payment Method -->
+          <div class="checkout-section-box">
+            <h2 class="checkout-sec-title">3. Payment Method</h2>
+            <div style="font-size: 0.75rem; color: var(--color-text-light); margin-bottom: 1rem; background: #eff6ff; border: 1px solid #bfdbfe; padding: 0.5rem; border-radius: 4px;">
+              ℹ️ Demo Portfolio Simulation: No real payment will be charged. Choose any demo method to test.
+            </div>
+
+            <!-- UPI Option -->
+            <div class="payment-method-card active" data-method="upi">
+              <div style="display: flex; justify-content: space-between; align-items: center;">
+                <span style="font-weight: 700; font-size: 0.9375rem;">UPI / QR (Google Pay, PhonePe, Paytm)</span>
+                <span style="font-size: 0.75rem; color: var(--color-success); font-weight: 700;">FASTEST</span>
+              </div>
+              <div id="paymentSubfields_upi" class="payment-subfields" style="margin-top: 0.75rem;">
+                <input type="text" class="form-input" placeholder="Enter UPI ID (e.g. name@okhdfcbank)" value="alex@okaxis" />
+              </div>
+            </div>
+
+            <!-- Card Option -->
+            <div class="payment-method-card" data-method="card">
+              <div style="font-weight: 700; font-size: 0.9375rem;">Credit / Debit Card (Demo)</div>
+              <div id="paymentSubfields_card" class="payment-subfields" style="display: none; margin-top: 0.75rem;">
+                <div class="form-group" style="margin-bottom: 0.5rem;">
+                  <input type="text" class="form-input" placeholder="Card Number (Demo only)" value="4111 2222 3333 4444" />
+                </div>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem;">
+                  <input type="text" class="form-input" placeholder="MM/YY" value="12/28" />
+                  <input type="text" class="form-input" placeholder="CVV" value="123" />
+                </div>
+              </div>
+            </div>
+
+            <!-- Cash on Delivery -->
+            <div class="payment-method-card" data-method="cod">
+              <div style="font-weight: 700; font-size: 0.9375rem;">Cash on Delivery (COD)</div>
+              <div id="paymentSubfields_cod" class="payment-subfields" style="display: none; margin-top: 0.5rem; font-size: 0.8125rem; color: var(--color-text-muted);">
+                Pay with cash or UPI QR upon doorstep delivery.
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- Right: 4. Order Summary -->
+        <div class="order-summary-card">
+          <h2 class="checkout-sec-title">4. Order Summary</h2>
+
+          <div id="checkoutItemsList"></div>
+
+          <div class="summary-row" style="margin-top: 1rem;">
+            <span>Total MRP</span>
+            <span id="checkoutOriginalSubtotal">₹0</span>
+          </div>
+
+          <div class="summary-row">
+            <span>Discount on MRP</span>
+            <span id="checkoutBagDiscount" style="color: var(--color-success); font-weight: 600;">-₹0</span>
+          </div>
+
+          <div id="checkoutCouponRow" class="summary-row" style="display: none;">
+            <span>Promo Code (STYLE20)</span>
+            <span id="checkoutCouponDiscount" style="color: var(--color-success); font-weight: 600;">-₹0</span>
+          </div>
+
+          <div class="summary-row">
+            <span>Delivery</span>
+            <span style="color: var(--color-success); font-weight: 700;">FREE</span>
+          </div>
+
+          <div class="summary-row total-row">
+            <span>To Pay</span>
+            <span id="checkoutGrandTotal">₹0</span>
+          </div>
+
+          <button id="btnPlaceOrder" class="btn btn-primary btn-block btn-lg" style="margin-top: 1.5rem;">
+            Place Order
+          </button>
+        </div>
+
+      </div>
+
+      <!-- Order Success View (Shown after placing order) -->
+      <div id="orderSuccessView" style="display: none; max-width: 620px; margin: 0 auto; text-align: center; background: #ffffff; border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 3rem 2rem;">
+        <div style="width: 60px; height: 60px; background: #ecfdf5; color: #059669; font-size: 1.75rem; font-weight: 800; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.25rem auto;">
+          ✓
+        </div>
+
+        <h1 style="font-size: 1.75rem; font-weight: 800; margin-bottom: 0.25rem;">Order Placed Successfully!</h1>
+        <p style="color: var(--color-text-muted); font-size: 0.9375rem; margin-bottom: 1.75rem;">
+          Thank you for shopping with StyleCart. Your order details are below:
+        </p>
+
+        <div style="background: var(--color-bg-subtle); border: 1px solid var(--color-border); border-radius: var(--radius-sm); padding: 1.25rem; text-align: left; margin-bottom: 2rem;">
+          <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem; font-size: 0.875rem;">
+            <span>Order ID:</span>
+            <strong id="successOrderId" style="font-family: monospace; font-size: 1rem;">SC-2026-00000</strong>
+          </div>
+          <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem; font-size: 0.875rem;">
+            <span>Total Amount Paid:</span>
+            <strong id="successOrderTotal">₹0</strong>
+          </div>
+          <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem; font-size: 0.875rem;">
+            <span>Estimated Delivery:</span>
+            <strong id="successEstDelivery">In 4 Days</strong>
+          </div>
+          <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem; font-size: 0.875rem;">
+            <span>Payment Method:</span>
+            <span id="successPaymentMethod">UPI</span>
+          </div>
+          <div style="border-top: 1px solid var(--color-border); margin-top: 0.5rem; padding-top: 0.5rem; font-size: 0.8125rem;">
+            <span style="color: var(--color-text-muted);">Delivering To:</span>
+            <div id="successShippingAddress" style="font-weight: 600; margin-top: 0.15rem;">Address</div>
+          </div>
+        </div>
+
+        <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+          <a id="btnTrackOrderSuccess" href="orders.html" class="btn btn-primary btn-lg">
+            Track Order
+          </a>
+          <a href="products.html" class="btn btn-outline btn-lg">
+            Continue Shopping
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" style="margin-top: 4rem;">
+    <div class="container" style="text-align: center; color: #94a3b8; font-size: 0.8125rem;">
+      <p>© 2026 StyleCart. Demo Portfolio Project.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/products-data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/recommendation.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/checkout-page.js"></script>
+</body>
+</html>

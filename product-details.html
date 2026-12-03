@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Details - StyleCart</title>
+  <meta name="description" content="View product specifications, size charts, material information, customer reviews, and order online with fast delivery." />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <span>✨ Special Offer: <strong>Free Delivery</strong> on all orders | Code: <strong>STYLE20</strong></span>
+  </div>
+
+  <!-- Navbar -->
+  <header class="header">
+    <div class="container">
+      <nav class="navbar">
+        <a href="index.html" class="logo">
+          <span class="logo-symbol">S</span>
+          <span>Style<span class="logo-highlight">Cart</span></span>
+        </a>
+
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="products.html?gender=Men" class="nav-link">Men</a></li>
+          <li><a href="products.html?gender=Women" class="nav-link">Women</a></li>
+          <li><a href="products.html?new=true" class="nav-link">New Arrivals</a></li>
+          <li><a href="products.html?sale=true" class="nav-link sale-link">Sale</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="nav-action-btn search-toggle-btn" title="Search" aria-label="Search">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          </button>
+          <a href="wishlist.html" class="nav-action-btn" title="Wishlist" aria-label="Wishlist">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            <span class="badge-count wishlist-count-badge">0</span>
+          </a>
+          <a href="orders.html" class="nav-action-btn" title="My Orders & Tracking" aria-label="Orders">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+          </a>
+          <a href="cart.html" class="nav-action-btn" title="Cart" aria-label="Cart">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+            <span class="badge-count cart-count-badge">0</span>
+          </a>
+          <button class="mobile-menu-toggle" aria-label="Toggle navigation menu">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer">
+    <div class="mobile-drawer-header">
+      <div class="logo">
+        <span class="logo-symbol">S</span>
+        <span>Style<span class="logo-highlight">Cart</span></span>
+      </div>
+      <button class="modal-close-btn mobile-menu-close">&times;</button>
+    </div>
+    <div class="mobile-nav-links">
+      <a href="index.html" class="mobile-nav-link">Home</a>
+      <a href="products.html" class="mobile-nav-link">All Products</a>
+      <a href="products.html?gender=Men" class="mobile-nav-link">Men's Fashion</a>
+      <a href="products.html?gender=Women" class="mobile-nav-link">Women's Fashion</a>
+      <a href="products.html?new=true" class="mobile-nav-link">New Arrivals</a>
+      <a href="products.html?sale=true" class="mobile-nav-link" style="color: var(--color-accent);">Sale</a>
+      <a href="wishlist.html" class="mobile-nav-link">My Wishlist</a>
+      <a href="orders.html" class="mobile-nav-link">My Orders & Tracking</a>
+      <a href="cart.html" class="mobile-nav-link">Shopping Bag</a>
+      <a href="admin.html" class="mobile-nav-link" style="color: var(--color-text-light); font-size: 0.875rem; margin-top: 1rem;">Admin & DS Analytics</a>
+    </div>
+  </div>
+  <div class="mobile-overlay"></div>
+
+  <!-- Breadcrumb Bar -->
+  <div class="breadcrumb-bar">
+    <div class="container">
+      <div class="breadcrumb-list">
+        <a href="index.html">Home</a>
+        <span class="breadcrumb-separator">/</span>
+        <a href="products.html" id="breadcrumbCategory">Catalog</a>
+        <span class="breadcrumb-separator">/</span>
+        <span id="breadcrumbCurrent" class="breadcrumb-current">Product Details</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Product Details Section -->
+  <main class="main-content section" style="padding-top: 1rem;">
+    <div class="container">
+      
+      <!-- Split Details Grid -->
+      <div class="product-details-layout">
+        
+        <!-- Left: Image Gallery -->
+        <div class="product-gallery-container">
+          <div id="galleryThumbnailsList" class="gallery-thumbnails-col"></div>
+          <div class="gallery-main-view">
+            <img id="galleryMainImage" src="" alt="Product Main View" class="gallery-main-img" />
+          </div>
+        </div>
+
+        <!-- Right: Product Info & Actions -->
+        <div class="product-info-col">
+          <div id="detailsBrand" class="details-brand">Brand</div>
+          <h1 id="detailsTitle" class="details-title">Product Name</h1>
+
+          <div id="detailsRatingRow" class="details-rating-row"></div>
+
+          <!-- Price Row -->
+          <div class="details-price-row">
+            <span id="detailsDiscountedPrice" class="details-discounted-price">₹0</span>
+            <span id="detailsOriginalPrice" class="details-original-price">₹0</span>
+            <span id="detailsDiscountPercent" class="details-discount-tag">0% OFF</span>
+          </div>
+          <div style="font-size: 0.75rem; color: var(--color-text-light); margin-bottom: 1.25rem;">Inclusive of all taxes.</div>
+
+          <!-- Color Selector -->
+          <div class="details-variant-section">
+            <div class="variant-label-row">
+              <span>Color: <strong id="selectedColorLabel" style="color: var(--color-text-main);">Default</strong></span>
+            </div>
+            <div id="detailsColorsRow" class="details-colors-row"></div>
+          </div>
+
+          <!-- Size Selector -->
+          <div class="details-variant-section">
+            <div class="variant-label-row">
+              <span>Select Size</span>
+              <span class="size-guide-btn" onclick="document.querySelector('#sizeGuideModal').classList.add('active'); document.body.style.overflow='hidden';">
+                Size Guide
+              </span>
+            </div>
+            <div id="detailsSizesGrid" class="details-sizes-grid"></div>
+          </div>
+
+          <!-- Quantity & Action Buttons -->
+          <div class="details-actions-row">
+            <div class="quantity-control-wrap">
+              <button id="qtyMinusBtn" class="qty-btn" aria-label="Decrease quantity">-</button>
+              <span id="qtyDisplay" class="qty-display">1</span>
+              <button id="qtyPlusBtn" class="qty-btn" aria-label="Increase quantity">+</button>
+            </div>
+
+            <button id="btnAddToCart" class="btn btn-primary btn-lg" style="flex: 1;">
+              Add to Cart
+            </button>
+
+            <button id="btnBuyNow" class="btn btn-accent btn-lg" style="flex: 1;">
+              Buy Now
+            </button>
+
+            <button id="detailsWishlistBtn" class="btn btn-outline" style="padding: 0.75rem 1.25rem;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+              <span>Wishlist</span>
+            </button>
+          </div>
+
+          <!-- Check Delivery Box -->
+          <div class="delivery-checker-box">
+            <div class="delivery-checker-title">Check Delivery Availability</div>
+            <div class="pincode-input-row">
+              <input type="text" id="pincodeInput" class="pincode-input" placeholder="Enter 6-digit pincode (e.g. 560001)" maxlength="6" />
+              <button id="btnCheckPincode" class="btn btn-secondary btn-sm">Check</button>
+            </div>
+            <div id="pincodeResult"></div>
+          </div>
+
+          <!-- Customer Confidence Section -->
+          <div class="confidence-strip">
+            <div class="confidence-item"><span class="confidence-check">✓</span> Easy 7-Day Returns</div>
+            <div class="confidence-item"><span class="confidence-check">✓</span> Secure Payment</div>
+            <div class="confidence-item"><span class="confidence-check">✓</span> Quality Checked</div>
+            <div class="confidence-item"><span class="confidence-check">✓</span> Customer Support</div>
+          </div>
+
+          <!-- Product Details Section -->
+          <div style="border-top: 1px solid var(--color-border); padding-top: 1.25rem; margin-top: 1.5rem;">
+            <h3 style="font-size: 1rem; font-weight: 700; margin-bottom: 0.75rem;">Product Details</h3>
+            <p id="detailsDescriptionText" style="font-size: 0.875rem; line-height: 1.5; color: var(--color-text-muted); margin-bottom: 1rem;"></p>
+            
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.65rem; font-size: 0.8125rem;">
+              <div><strong>Material:</strong> <span id="detailsMaterialText" style="color: var(--color-text-muted);">100% Cotton</span></div>
+              <div><strong>Fit:</strong> <span id="detailsFitText" style="color: var(--color-text-muted);">Regular Fit</span></div>
+              <div><strong>Care:</strong> <span id="detailsCareText" style="color: var(--color-text-muted);">Machine wash cold</span></div>
+              <div><strong>Country of Origin:</strong> <span id="detailsOriginText" style="color: var(--color-text-muted);">India</span></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Customer Reviews Section -->
+      <section style="border-top: 1px solid var(--color-border); padding-top: 3rem; margin-bottom: 3.5rem;">
+        <div class="section-header" style="text-align: left; max-width: none; margin-bottom: 1.5rem;">
+          <h2 class="section-title">Customer Reviews</h2>
+          <p class="section-subtitle">Real feedback from verified buyers.</p>
+        </div>
+
+        <div class="reviews-summary-grid">
+          <div class="reviews-score-col">
+            <div id="reviewsScoreBig" class="score-big">4.6</div>
+            <div style="color: var(--color-star); font-size: 1.1rem; margin-bottom: 0.25rem;">★★★★★</div>
+            <div style="font-size: 0.8125rem; color: var(--color-text-light);">Overall Rating</div>
+          </div>
+
+          <div id="ratingDistributionBars" class="rating-distribution-bars">
+            <!-- Populated by details.js -->
+          </div>
+        </div>
+
+        <div id="productReviewsList" class="reviews-cards-list">
+          <!-- Populated by details.js -->
+        </div>
+      </section>
+
+      <!-- Recommended For You Section -->
+      <section style="border-top: 1px solid var(--color-border); padding-top: 3rem;">
+        <div class="section-header" style="margin-bottom: 2rem;">
+          <h2 class="section-title">Recommended For You</h2>
+          <p class="section-subtitle">Customers who viewed this item also loved these styles.</p>
+        </div>
+
+        <div id="similarProductsGrid" class="product-grid"></div>
+      </section>
+
+      <!-- Recently Viewed Section -->
+      <section class="recently-viewed-section" style="display: none; border-top: 1px solid var(--color-border); padding-top: 3rem; margin-top: 3rem;">
+        <div class="section-header" style="margin-bottom: 2rem;">
+          <h2 class="section-title">Recently Viewed</h2>
+        </div>
+
+        <div id="recentlyViewedDetailsGrid" class="product-grid"></div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Size Guide Modal -->
+  <div id="sizeGuideModal" class="modal-overlay">
+    <div class="modal-dialog" style="max-width: 580px;">
+      <button class="modal-close-btn" onclick="document.querySelector('#sizeGuideModal').classList.remove('active'); document.body.style.overflow='';">&times;</button>
+      <h3 style="font-size: 1.25rem; margin-bottom: 1rem;">Standard Size Guide (Inches)</h3>
+
+      <table style="width: 100%; border-collapse: collapse; font-size: 0.8125rem; text-align: center;">
+        <thead>
+          <tr style="background: var(--color-bg-muted); border-bottom: 1px solid var(--color-border);">
+            <th style="padding: 0.6rem;">Size</th>
+            <th style="padding: 0.6rem;">Chest (in)</th>
+            <th style="padding: 0.6rem;">Waist (in)</th>
+            <th style="padding: 0.6rem;">Length (in)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid var(--color-border);"><td style="padding: 0.5rem; font-weight: 700;">XS</td><td>34 - 36</td><td>28 - 30</td><td>26.5</td></tr>
+          <tr style="border-bottom: 1px solid var(--color-border);"><td style="padding: 0.5rem; font-weight: 700;">S</td><td>36 - 38</td><td>30 - 32</td><td>27.5</td></tr>
+          <tr style="border-bottom: 1px solid var(--color-border);"><td style="padding: 0.5rem; font-weight: 700;">M</td><td>38 - 40</td><td>32 - 34</td><td>28.5</td></tr>
+          <tr style="border-bottom: 1px solid var(--color-border);"><td style="padding: 0.5rem; font-weight: 700;">L</td><td>40 - 42</td><td>34 - 36</td><td>29.5</td></tr>
+          <tr style="border-bottom: 1px solid var(--color-border);"><td style="padding: 0.5rem; font-weight: 700;">XL</td><td>42 - 44</td><td>36 - 38</td><td>30.5</td></tr>
+          <tr><td style="padding: 0.5rem; font-weight: 700;">XXL</td><td>44 - 46</td><td>38 - 40</td><td>31.5</td></tr>
+        </tbody>
+      </table>
+
+      <div style="margin-top: 1.25rem; text-align: right;">
+        <button class="btn btn-primary btn-sm" onclick="document.querySelector('#sizeGuideModal').classList.remove('active'); document.body.style.overflow='';">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Global Search Modal -->
+  <div id="searchModal" class="modal-overlay">
+    <div class="modal-dialog search-modal-dialog">
+      <button class="modal-close-btn search-modal-close" aria-label="Close search">&times;</button>
+      <div class="search-bar-input-wrap">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <input type="text" id="globalSearchInput" class="search-input-field" placeholder="Search by name, category, or color..." autocomplete="off" />
+      </div>
+      <div id="searchResultsList" class="search-results-list"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <span class="logo-symbol">S</span>
+            <span>Style<span class="logo-highlight">Cart</span></span>
+          </a>
+          <p class="footer-tagline">"Fashion made simple."<br/>Clear sizing, transparent materials, and customer reviews.</p>
+        </div>
+        <div class="footer-column">
+          <h4>Customer Service</h4>
+          <div class="footer-links">
+            <a href="orders.html">Track Order</a>
+            <a href="javascript:void(0)" onclick="StyleCart.showToast('Free delivery on all orders.', 'info')">Shipping</a>
+            <a href="javascript:void(0)" onclick="StyleCart.showToast('Easy 7-day doorstep returns.', 'info')">Returns</a>
+          </div>
+        </div>
+        <div class="footer-column">
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="products.html?gender=Men">Men's Collection</a>
+            <a href="products.html?gender=Women">Women's Collection</a>
+            <a href="wishlist.html">Saved Wishlist</a>
+            <a href="admin.html">Admin & Analytics</a>
+          </div>
+        </div>
+        <div class="footer-column">
+          <h4>Help</h4>
+          <div class="footer-links">
+            <a href="javascript:void(0)" onclick="StyleCart.showToast('Support email: care@stylecart.in', 'info')">care@stylecart.in</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>© 2026 StyleCart. All rights reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/products-data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/recommendation.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/details.js"></script>
+</body>
+</html>
